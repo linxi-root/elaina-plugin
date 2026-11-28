@@ -32,7 +32,7 @@ __plugin_meta__ = {
     'author': '独弈',
     'description': '利用微信ClawBot实现管理框架机器人、查看机器人DAU数据、查看系统状态',
     'version': '1.0.5',
-    'github': 'https://github.com/linxi-root/elainabot-wechat-bot',
+    'github': 'https://github.com/linxi-root/elainabot-plugin',
 }
 
 # ══════════════════════════════════════════════════════════════════════════
